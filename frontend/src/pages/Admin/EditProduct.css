@@ -1,0 +1,70 @@
+.edit-product {
+  max-width: 700px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+.edit-product h1 {
+  text-align: center;
+  color: #1e293b;
+  margin-bottom: 30px;
+}
+
+.edit-product form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.edit-product input,
+.edit-product textarea,
+.edit-product select {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: .3s;
+}
+
+.edit-product textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.edit-product input:focus,
+.edit-product textarea:focus,
+.edit-product select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37,99,235,.15);
+}
+
+.edit-product button {
+  padding: 15px;
+  background: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.edit-product button:hover {
+  background: #15803d;
+  transform: translateY(-2px);
+}
+
+@media(max-width:768px){
+
+.edit-product{
+margin:20px;
+padding:25px;
+}
+
+}

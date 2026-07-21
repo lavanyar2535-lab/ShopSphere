@@ -1,0 +1,86 @@
+.admin-orders {
+  width: 95%;
+  margin: 35px auto;
+}
+
+.admin-orders h1 {
+  color: #1e293b;
+  margin-bottom: 25px;
+}
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0,0,0,.08);
+}
+
+.orders-table thead {
+  background: #2563eb;
+  color: white;
+}
+
+.orders-table th,
+.orders-table td {
+  padding: 16px;
+  text-align: left;
+}
+
+.orders-table tbody tr {
+  border-bottom: 1px solid #eee;
+}
+
+.orders-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.orders-table select {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.pending {
+  background: #f59e0b;
+}
+
+.confirmed {
+  background: #3b82f6;
+}
+
+.packed {
+  background: #8b5cf6;
+}
+
+.shipped {
+  background: #06b6d4;
+}
+
+.delivered {
+  background: #16a34a;
+}
+
+.cancelled {
+  background: #ef4444;
+}
+
+@media(max-width:768px){
+
+.orders-table{
+display:block;
+overflow-x:auto;
+white-space:nowrap;
+}
+
+}

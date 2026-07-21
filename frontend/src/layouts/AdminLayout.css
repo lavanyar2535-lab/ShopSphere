@@ -1,0 +1,55 @@
+/* ================================= */
+/* ADMIN LAYOUT */
+/* ================================= */
+
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f8fafc;
+}
+
+/* ================================= */
+/* MAIN CONTENT */
+/* ================================= */
+
+.admin-main-content {
+  flex: 1;
+  min-width: 0;
+  padding: 30px;
+  overflow-x: auto;
+}
+
+/* ================================= */
+/* TABLET */
+/* ================================= */
+
+@media (max-width: 1024px) {
+  .admin-main-content {
+    padding: 24px;
+  }
+}
+
+/* ================================= */
+/* MOBILE */
+/* ================================= */
+
+@media (max-width: 768px) {
+  .admin-layout {
+    flex-direction: column;
+  }
+
+  .admin-main-content {
+    width: 100%;
+    padding: 20px 15px;
+  }
+}
+
+/* ================================= */
+/* SMALL MOBILE */
+/* ================================= */
+
+@media (max-width: 480px) {
+  .admin-main-content {
+    padding: 15px 10px;
+  }
+}

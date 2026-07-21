@@ -1,0 +1,31 @@
+.dashboard-card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,.08);
+  transition: .3s;
+  cursor: pointer;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0,0,0,.12);
+}
+
+.dashboard-title {
+  color: #64748b;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.dashboard-value {
+  font-size: 34px;
+  font-weight: bold;
+}
+
+.dashboard-icon {
+  font-size: 48px;
+}
